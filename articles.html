@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Journal — Sports Rehabilitation Articles | Northline</title>
+  <meta name="description" content="Practical articles from Northline's specialists on returning to running, knee, shoulder, ankle and back problems, and what to expect from sports rehabilitation." />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body data-page="articles" id="top">
+  <div id="layout-header"></div>
+  <main id="main">
+
+    <section class="sec light page-hero journal-hero">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb" data-reveal><a href="index.html">Home</a><span aria-hidden="true">/</span><span>Journal</span></nav>
+        <span class="eyebrow" data-reveal>Northline Journal</span>
+        <h1 class="h-1" data-reveal style="--d:80">Practical reading for people who train</h1>
+        <div id="featured"></div>
+      </div>
+    </section>
+
+    <section class="sec dark" aria-labelledby="all-title">
+      <div class="wrap">
+        <div class="sec-head section-heading-wide">
+          <div><span class="eyebrow" data-reveal>All articles</span><h2 class="h-1 split" id="all-title" style="margin-top:22px">Explore the journal</h2></div>
+        </div>
+        <div class="art-filter" id="art-filter" role="group" aria-label="Filter articles by topic"></div>
+        <div class="art-grid" id="art-grid"></div>
+      </div>
+    </section>
+
+    <section class="sec light" aria-labelledby="news-title">
+      <div class="wrap">
+        <div class="news" data-cursor-glow data-reveal>
+          <div><span class="eyebrow">Newsletter</span><h2 class="h-2" id="news-title" style="margin-top:18px">One useful email a month</h2><p class="lead" style="margin-top:14px">New articles, return-to-sport checklists and the occasional training tip from our team.</p></div>
+          <form id="news-form" novalidate>
+            <input type="email" name="email" placeholder="Your email" aria-label="Email address" autocomplete="email" />
+            <button class="btn" type="submit">Subscribe <i data-icon="arrow"></i></button>
+            <p class="msg" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="layout-footer"></div>
+  <script src="js/layout.js"></script>
+  <script src="js/data/articles.js"></script>
+  <script src="js/articles.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animations/buttons.js"></script>
+  <script src="js/animations/reveal.js"></script>
+  <script src="js/animations/tilt.js"></script>
+  <script src="js/forms.js"></script>
+</body>
+</html>

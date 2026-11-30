@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Article — Northline Journal</title>
+  <meta name="description" content="Northline Journal article." />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body data-page="article" id="top">
+  <div class="progress-bar" id="progress" aria-hidden="true"></div>
+  <div id="layout-header"></div>
+  <main id="main">
+
+    <section class="sec light article-hero">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="articles.html">Journal</a><span aria-hidden="true">/</span><span id="a-cat">Article</span></nav>
+        <h1 class="h-1" id="a-title">Loading…</h1>
+        <p class="lead" id="a-excerpt" style="margin-bottom:30px"></p>
+        <div class="article-byline">
+          <span class="who"><img id="a-author-img" src="img/team-elena.webp" alt="" /><span id="a-author"></span></span>
+          <span id="a-date"></span><span id="a-read"></span>
+        </div>
+        <div class="article-cover"><div class="ph" id="a-cover-wrap"><img id="a-cover" src="img/studio-a.webp" alt="" /></div></div>
+      </div>
+    </section>
+
+    <section class="sec dark" id="a-section">
+      <div class="wrap">
+        <div class="article-layout">
+          <nav class="toc" id="a-toc" aria-label="Table of contents"></nav>
+          <div class="article-body"><div class="prose" id="a-body"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec light" aria-labelledby="rel-title">
+      <div class="wrap related-layout">
+        <div class="related-heading">
+          <span class="eyebrow">Keep reading</span>
+          <h2 class="h-1" id="rel-title">More from the journal</h2>
+        </div>
+        <div class="art-grid" id="related"></div>
+        <div class="related-action"><a class="btn btn--dark" href="index.html#booking">Book first visit <i data-icon="arrow"></i></a></div>
+      </div>
+    </section>
+  </main>
+  <div id="layout-footer"></div>
+  <script src="js/layout.js"></script>
+  <script src="js/data/articles.js"></script>
+  <script src="js/articles.js"></script>
+  <script src="js/article.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animations/buttons.js"></script>
+  <script src="js/animations/reveal.js"></script>
+</body>
+</html>

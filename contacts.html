@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contacts & Directions — Northline Sports Rehab, 218 Mercer St, New York</title>
+  <meta name="description" content="Visit Northline Sports Rehab at 218 Mercer Street, New York. Opening hours, phone, email, subway and bus directions, and a contact form." />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body data-page="contacts" id="top">
+  <div id="layout-header"></div>
+  <main id="main">
+
+    <section class="sec light page-hero">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb" data-reveal><a href="index.html">Home</a><span aria-hidden="true">/</span><span>Contacts</span></nav>
+        <span class="eyebrow" data-reveal>Contacts</span>
+        <h1 class="h-1" data-reveal style="--d:80;margin-block:22px var(--heading-gap);max-width:14em">Visit us on Mercer Street</h1>
+        <div class="contact-grid">
+          <div class="info-list" data-stagger="90">
+            <div class="info"><span class="ico"><i data-icon="pin"></i></span><div><h3>Address</h3><p>218 Mercer Street, Floor 2<br>New York, NY 10012</p></div></div>
+            <div class="info"><span class="ico"><i data-icon="phone"></i></span><div><h3>Phone &amp; email</h3><p><a href="tel:+12125550148">(212) 555-0148</a><br><a href="mailto:care@northlinerehab.com">care@northlinerehab.com</a></p></div></div>
+            <div class="info"><span class="ico"><i data-icon="clock"></i></span><div><h3>Opening hours</h3>
+              <table class="hours"><tbody>
+                <tr data-d="1,2,3,4,5"><td>Monday – Friday</td><td>7:00 – 20:00</td></tr>
+                <tr data-d="6"><td>Saturday</td><td>8:00 – 16:00</td></tr>
+                <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+              </tbody></table></div></div>
+          </div>
+          <div class="map-card" data-reveal="scale">
+            <img src="img/map.svg" alt="Map showing Northline at 218 Mercer Street with nearby subway stations" />
+            <div class="map-pin"><div class="bubble"><b>Northline Sports Rehab</b>218 Mercer St, Floor 2</div><div class="stem"></div><div class="pulse"></div></div>
+            <div class="map-actions"><a class="btn btn--sm btn--map-primary" href="https://www.openstreetmap.org/?mlat=40.7265&amp;mlon=-73.9966#map=17/40.7265/-73.9966" target="_blank" rel="noopener">Open in maps</a><a class="btn btn--sm btn--map" href="index.html#booking">Book first visit</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec dark" id="message" aria-labelledby="msg-title">
+      <div class="wrap">
+        <div class="msg-grid">
+          <div>
+            <span class="eyebrow" data-reveal>Write to us</span>
+            <h2 class="h-1 split" id="msg-title" style="margin-block:22px var(--title-copy-gap)">Questions before you book?</h2>
+            <p class="lead" data-reveal>Ask about your situation, insurance receipts, or whether we are the right fit. We reply within one business day — usually faster.</p>
+            <div class="chips" style="margin-top:28px" data-reveal><span class="chip">Reply in 1 business day</span><span class="chip">No obligation</span></div>
+          </div>
+          <div class="book-card" data-reveal style="--d:100">
+            <form id="contact-form" novalidate>
+              <div class="form-grid">
+                <div class="field"><label for="c-n">Your name</label><input id="c-n" name="cname" type="text" autocomplete="name" placeholder="Jordan Ellis" /><p class="err" role="alert"></p></div>
+                <div class="field"><label for="c-e">Email</label><input id="c-e" name="cemail" type="email" autocomplete="email" placeholder="jordan@example.com" /><p class="err" role="alert"></p></div>
+                <div class="field full"><label for="c-s">Topic</label><select id="c-s" name="csubject"><option value="">Select…</option><option>Question about a first visit</option><option>Return-to-running program</option><option>Insurance &amp; receipts</option><option>Coordination with my surgeon or coach</option><option>Something else</option></select><p class="err" role="alert"></p></div>
+                <div class="field full"><label for="c-m">Message</label><textarea id="c-m" name="cmessage" placeholder="Tell us a little about your injury or goal…"></textarea><p class="err" role="alert"></p></div>
+              </div>
+              <div style="margin-top:24px"><button class="btn" type="submit">Send message <i data-icon="arrow"></i></button></div>
+              <p class="form-ok" id="contact-ok" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec light contact-transit" aria-labelledby="getting-title">
+      <div class="wrap">
+        <div class="sec-head section-heading-wide">
+          <div><span class="eyebrow" data-reveal>Getting here</span><h2 class="h-1 split" id="getting-title" style="margin-top:22px">Your route to Northline</h2></div>
+        </div>
+        <div class="transit" data-stagger="110">
+          <article class="card"><span class="ico"><i data-icon="train"></i></span><h3>By subway</h3><p><span class="line-dot">6</span> Astor Place — 4 min walk<br><span class="line-dot">N</span><span class="line-dot">R</span> 8 St–NYU — 5 min walk<br><span class="line-dot">A</span><span class="line-dot">C</span><span class="line-dot">E</span> W 4 St — 7 min walk</p></article>
+          <article class="card"><span class="ico"><i data-icon="bus"></i></span><h3>By bus &amp; bike</h3><p>Bus M1 and M55 stop within two blocks. A Citi Bike dock is at the corner of Mercer and Bleecker, and there is secure bike parking in the lobby.</p></article>
+          <article class="card"><span class="ico"><i data-icon="car"></i></span><h3>By car</h3><p>Street parking is limited. The garage at 225 Mercer Street is a 1-minute walk — ask reception for a validated rate when you arrive.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="layout-footer"></div>
+  <script src="js/layout.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animations/buttons.js"></script>
+  <script src="js/animations/reveal.js"></script>
+  <script src="js/forms.js"></script>
+</body>
+</html>
